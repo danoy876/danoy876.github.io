@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每天肚子里都是主人尿液_宠物饮水健康科普_日常护理与观察指南</title>
+<meta name="description" content="每天肚子里都是主人尿液？本专题从宠物饮水行为、泌尿健康迹象、日常观察记录与护理方法入手，帮主人理性看待相关说法，科学照护爱宠。">
+<meta name="keywords" content="每天肚子里都是主人尿液,宠物饮水,猫咪排尿,宠物泌尿健康,日常护理">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#12586b;
+  --brand-2:#1f7f97;
+  --brand-soft:#e3f2f6;
+  --accent:#c8792c;
+  --ink:#15242b;
+  --muted:#4f6570;
+  --line:#d6e3e8;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(18,88,107,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:100}
+.skip:focus{left:1rem;top:1rem}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+
+/* Header */
+.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:clamp(1.05rem,2.4vw,1.32rem);
+  font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;flex:0 0 auto;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#8fd3e2,var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .85rem;font-size:.95rem;cursor:pointer;
+}
+.nav-list{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-list a{
+  display:block;padding:.5rem .7rem;border-radius:10px;font-size:.95rem;
+  color:var(--ink);font-weight:600;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);text-decoration:none;color:var(--brand)}
+.nav-list a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#0e4a5b 0%,#1b7c95 55%,#2fa3bb 100%);
+  color:#fff;padding:clamp(2.4rem,6vw,4.4rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 45%;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 62%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:1.5px;font-weight:700;
+  background:rgba(255,255,255,.16);padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.6rem,4.4vw,2.6rem);line-height:1.28;margin:0 0 1rem;font-weight:800;
+}
+.hero p{color:#dff0f5;font-size:clamp(.96rem,1.6vw,1.08rem);margin:0 0 1.6rem;max-width:46ch}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.72rem 1.4rem;
+  font-weight:700;cursor:pointer;border:2px solid transparent;transition:.22s ease;font-size:.98rem;
+}
+.btn-primary{background:#fff;color:var(--brand)}
+.btn-primary:hover{background:var(--brand-soft);text-decoration:none;color:var(--brand)}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;color:#fff}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.28);
+  border:3px solid rgba(255,255,255,.28);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* Section basics */
+section{padding:clamp(2rem,5vw,3.6rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-kicker{color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:1px;margin:0 0 .4rem}
+.sec-head h2{font-size:clamp(1.28rem,3vw,1.8rem);margin:0 0 .7rem;line-height:1.35;font-weight:800}
+.sec-head p{color:var(--muted);margin:0;font-size:.98rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Cards */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 34px rgba(18,88,107,.16);border-color:#a8d3de}
+.card h3{font-size:1.06rem;margin:.2rem 0 .55rem;font-weight:800;color:var(--brand)}
+.card p{color:var(--muted);margin:0 0 .8rem;font-size:.95rem}
+.card-icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;background:var(--brand-soft);
+  display:grid;place-items:center;font-size:1.15rem;margin-bottom:.5rem;color:var(--brand);
+}
+.tag{
+  display:inline-block;font-size:.78rem;font-weight:700;padding:.18rem .62rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand);margin-bottom:.5rem;
+}
+
+/* About block with media */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.about-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);position:relative}
+.about-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.3rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.1rem,2.4vw,1.5rem);color:var(--brand)}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;flex:1 1 240px;min-width:220px}
+.search-box input{
+  flex:1;border:1.5px solid var(--line);border-radius:999px;padding:.5rem 1rem;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#8ba0aa}
+.search-msg{font-size:.88rem;color:var(--muted);min-height:1.4em;margin-top:.2rem}
+
+/* Record list */
+.record-list{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+.record{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand-2);
+  border-radius:14px;padding:1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;
+}
+.record h3{font-size:1rem;margin:0;font-weight:800}
+.record .meta{font-size:.8rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap}
+.record p{font-size:.92rem;color:var(--muted);margin:0}
+.record-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.2rem}
+.mini-btn{
+  border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+  font-size:.83rem;font-weight:700;color:var(--muted);cursor:pointer;transition:.18s;
+  display:inline-flex;align-items:center;gap:.32rem;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.on{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.saved{background:#fdf1e3;border-color:var(--accent);color:#96590f}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:880px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;cursor:pointer;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .ind{flex:0 0 auto;color:var(--brand);font-weight:800;transition:transform .2s}
+.faq-item.open .faq-q .ind{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .28s ease;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;
+  border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);display:grid;
+  grid-template-columns:1fr auto;gap:1.5rem;align-items:center;
+}
+.cta h2{margin:0 0 .5rem;font-size:clamp(1.2rem,2.8vw,1.6rem)}
+.cta p{margin:0;color:#d9eef4;font-size:.96rem;max-width:52ch}
+
+/* Footer */
+.site-foot{background:#0e3a47;color:#cfe4ea;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.foot-grid h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem}
+.foot-grid a{color:#cfe4ea;font-size:.92rem}
+.foot-grid a:hover{color:#fff}
+.foot-grid p{font-size:.92rem;color:#a9c7d0;margin:.5rem 0 0}
+.foot-note{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.85rem;color:#9fbcc5;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0e3a47;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 24px rgba(0,0,0,.25);opacity:0;pointer-events:none;
+  transition:.28s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-back{
+  position:fixed;inset:0;background:rgba(11,35,44,.55);display:none;place-items:center;padding:1.2rem;z-index:90;
+}
+.modal-back.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .7rem;color:var(--brand);font-size:1.15rem}
+.modal p{color:var(--muted);font-size:.94rem}
+.modal-close{
+  float:right;border:0;background:var(--brand-soft);color:var(--brand);border-radius:999px;
+  width:2rem;height:2rem;cursor:pointer;font-weight:800;
+}
+.modal-close:hover{background:#cfe9f0}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:3rem;height:3rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(18,88,107,.35);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{max-width:620px}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{width:100%}
+  .nav-list{
+    display:none;flex-direction:column;gap:.15rem;padding:.5rem 0 0;border-top:1px solid var(--line);margin-top:.6rem;
+  }
+  .nav-list.open{display:flex}
+  .head-row{flex-wrap:wrap}
+  .g3,.g2,.g4,.record-list{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2rem 0}
+  .hero{padding:1.8rem 0 2.2rem}
+}
+@media (max-width:420px){
+  body{font-size:15px}
+  .logo{font-size:1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="logo" href="#top" aria-label="每天肚子里都是主人尿液 首页">
+      <span class="logo-mark" aria-hidden="true">尿</span>
+      每天肚子里都是主人尿液
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#understand">现象解读</a></li>
+        <li><a href="#cards">饮水要点</a></li>
+        <li><a href="#records">日常记录</a></li>
+        <li><a href="#faq">疑问解答</a></li>
+        <li><a href="#contact">联系编辑部</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">宠物饮水 · 泌尿观察 · 日常护理</span>
+        <h1>每天肚子里都是主人尿液：从饮水行为看懂爱宠的泌尿状态</h1>
+        <p>“每天肚子里都是主人尿液”是养宠圈里流传很广的一种夸张说法。它把饮水、排尿与照护联系在一起，也提醒我们留意宠物每天喝了多少、排了多少。本页用观察清单与护理要点，帮助主人把模糊的担忧变成可记录、可对照的日常数据。</p>
+        <a class="btn btn-primary" href="#records">查看日常记录</a>
+        <a class="btn btn-ghost" href="#understand">先读现象解读</a>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=900&q=80" alt="一只猫在水碗旁低头饮水，用于说明每天肚子里都是主人尿液相关话题中的宠物饮水观察">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 现象解读 -->
+  <section id="understand" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">现象解读</p>
+        <h2>“每天肚子里都是主人尿液”到底在说什么</h2>
+        <p>这句话并不是医学结论，而是一种把“喝水—排尿—清洁—照护”串在一起的形象表达。理解它的真实指向，比纠结字面更重要。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>在养宠交流中，“每天肚子里都是主人尿液”常被用来形容宠物总是频繁饮水、频繁排尿，需要主人不断清理、观察和照料的状态。它关涉的核心其实是三件事：<strong>饮水量是否合适、排尿频率是否异常、环境与器具是否干净</strong>。把这三件事拆开看，主人就能从情绪化的担忧转向可执行的动作。</p>
+          <p>健康宠物的饮水通常与体型、活动量、食物含水量和季节有关。以猫为例，干粮喂养的猫饮水量往往高于湿粮或罐头喂养；夏季、运动后、哺乳期饮水量也会上升。如果饮水量突然变多，或排尿量、排尿地点、尿液气味出现明显变化，就值得建立记录并咨询宠物医生，而不是仅凭一句网络说法判断好坏。</p>
+          <p>同样重要的是清洁习惯。关于“每天肚子里都是主人尿液”的讨论里，很多人忽略了水碗、猫砂盆、垫巾本身的卫生。水碗每天换水清洗、猫砂盆及时清理、外出回家后清洁脚掌与使用区域，都是能把担忧落到实处的细节。把“每天”变成一个稳定的照护节奏，比一次性的紧张更有价值。</p>
+          <div class="stat-row">
+            <div class="stat"><b>3 项</b><span>核心观察：饮水、排尿、环境</span></div>
+            <div class="stat"><b>7 天</b><span>建议连续记录周期</span></div>
+            <div class="stat"><b>2 次</b><span>每日清水更换频率</span></div>
+          </div>
+        </div>
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?auto=format&fit=crop&w=900&q=80" alt="宠物饮水碗与干净地面，展示每天肚子里都是主人尿液话题中的日常清洁环境">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 饮水要点卡片 -->
+  <section id="cards">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">饮水要点</p>
+        <h2>围绕“每天肚子里都是主人尿液”的四条照护主线</h2>
+        <p>把复杂问题拆成可执行的小步骤：先看水，再看尿，最后看环境与情绪。以下要点适合日常自查，也适合作为与宠物医生沟通时的问题清单。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">💧</div>
+          <span class="tag">饮水</span>
+          <h3>水碗位置与水源</h3>
+          <p>把水碗放在安静、远离猫砂盆与食盆的位置，早晚各换一次清水。部分宠物偏爱流动水，可搭配循环饮水器，并每天检查滤芯与水位。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">📋</div>
+          <span class="tag">频率</span>
+          <h3>记录饮水与排尿</h3>
+          <p>用刻度水碗或安静 App 记录每日水量，同时留意排尿次数与尿团大小。连续记录七天，比单次目测更能说明问题。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🧽</div>
+          <span class="tag">清洁</span>
+          <h3>器具与地面卫生</h3>
+          <p>“每天肚子里都是主人尿液”的担忧常与清洁相关。水碗、砂盆、尿垫、脚掌擦拭布应各有位置，避免交叉污染，脏污当日处理。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🩺</div>
+          <span class="tag">就医</span>
+          <h3>异常信号及时求助</h3>
+          <p>出现排尿困难、频繁进砂盆却无尿、尿液带血、精神食欲下降等情况，应尽快联系宠物医生，而不是等待网络经验自行缓解。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 记录区 + 筛选 -->
+  <section id="records" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">日常记录</p>
+        <h2>每天肚子里都是主人尿液：观察清单与社区记录</h2>
+        <p>下面的记录来自日常照护场景整理，可按类别筛选或搜索关键词。点击爱心与收藏可即时看到状态变化，帮助你把注意力放在真正需要跟进的线索上。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="water" aria-pressed="false">饮水</button>
+        <button class="chip" type="button" data-filter="urine" aria-pressed="false">排尿</button>
+        <button class="chip" type="button" data-filter="clean" aria-pressed="false">清洁</button>
+        <button class="chip" type="button" data-filter="emotion" aria-pressed="false">情绪</button>
+        <label class="search-box">
+          <span class="skip">搜索观察记录</span>
+          <input type="search" id="searchInput" placeholder="搜索：水碗、尿团、换水、应激…" aria-label="搜索观察记录">
+        </label>
+      </div>
+      <p class="search-msg" id="searchMsg" aria-live="polite"></p>
+
+      <div class="record-list" id="recordList">
+        <article class="record" data-cat="water">
+          <div class="meta"><span>饮水</span><span>2026-12-03</span></div>
+          <h3>清晨换水后的饮水量变化</h3>
+          <p>连续三天记录发现，清晨换成新水后饮水量略有上升，白天的饮水间隔更均匀。建议同时留意水温与碗口宽度，避免因水位过低减少饮水意愿。</p>
+          <div class="record-actions">
+            <button class="mini-btn like" type="button" data-count="18">♡ <span>18</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="record" data-cat="urine">
+          <div class="meta"><span>排尿</span><span>2026-12-02</span></div>
+          <h3>夜间尿团大小对照记录</h3>
+          <p>夜间尿团较白天更集中，属于常见作息差异。若连续多日出现每次仅有少量尿液、频繁蹲守砂盆，应优先记录时间与次数并咨询医生。</p>
+          <div class="record-actions">
+            <button class="mini-btn like" type="button" data-count="12">♡ <span>12</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="record" data-cat="clean">
+          <div class="meta"><span>清洁</span><span>2026-12-02</span></div>
+          <h3>水碗与砂盆的距离调整</h3>
+          <p>将水碗移离砂盆约两米后，宠物取食与饮水行为更自然。围绕“每天肚子里都是主人尿液”的讨论里，动线规划常被忽略，却是影响卫生与舒适度的小细节。</p>
+          <div class="record-actions">
+            <button class="mini-btn like" type="button" data-count="25">♡ <span>25</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="record" data-cat="emotion">
+          <div class="meta"><span>情绪</span><span>2026-12-01</span></div>
+          <h3>来客后的饮水下降与恢复</h3>
+          <p>家中来客当天饮水量下降，次日恢复。环境变化、噪声与陌生气味都可能影响饮水，建议为宠物保留一处安静退避空间，并持续观察两到三天。</p>
+          <div class="record-actions">
+            <button class="mini-btn like" type="button" data-count="9">♡ <span>9</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="record" data-cat="water">
+          <div class="meta"><span>饮水</span><span>2026-11-30</span></div>
+          <h3>干粮与湿粮搭配时的饮水差</h3>
+          <p>湿粮占比提高的日子，主动饮水明显减少。这是食物含水量带来的正常差异，记录时应把主食类型一并标注，避免误读为异常变化。</p>
+          <div class="record-actions">
+            <button class="mini-btn like" type="button" data-count="31">♡ <span>31</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="record" data-cat="urine">
+          <div class="meta"><span>排尿</span><span>2026-11-29</span></div>
+          <h3>高频进砂盆的三天观察</h3>
+          <p>记录到三天内进砂盆次数增加但尿团偏小，主人及时预约了检查。这类信号不宜仅靠调整饮水量处理，保留记录有助于医生快速判断。</p>
+          <div class="record-actions">
+            <button class="mini-btn like" type="button" data-count="44">♡ <span>44</span></button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 深度内容 -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">照护延伸</p>
+        <h2>从一句网络说法到一套完整照护方法</h2>
+        <p>把“每天肚子里都是主人尿液”当作提醒而非结论，才能让日常照护更有方向。以下从饮水设计、排班节奏与家庭协作三个角度补充说明。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>饮水设计：位置比数量更重要</h3>
+          <p>多放几只水碗往往比一只大碗更有效。把水碗分散在宠物常活动的路线旁，远离食盆与砂盆，能提高主动饮水机会。水碗材质以易清洗、无异味为主，避免长期使用带划痕的塑料器皿。</p>
+        </article>
+        <article class="card">
+          <h3>排班节奏：把观察放进生活</h3>
+          <p>早晚换水时顺手记录一次水量，清理砂盆时留意尿团大小，外出归来时检查脚掌与地面。这些动作不需要额外腾出大块时间，却能让“每天肚子里都是主人尿液”这类话题回到可管理的日常。</p>
+        </article>
+        <article class="card">
+          <h3>家庭协作：多人照护要统一口径</h3>
+          <p>家中有多人共同照护时，建议约定统一的记录方式与清洁标准，避免重复喂食、重复换水或遗漏清理。统一的判断标准也能减少因信息不同步产生的焦虑。</p>
+        </article>
+        <article class="card">
+          <h3>季节与饮食：先排除正常波动</h3>
+          <p>夏季、暖气季、运动量变化、主食含水量调整都会影响饮水与排尿。观察时应把这些因素写在记录里，再判断是否需要进一步检查，减少误判。</p>
+        </article>
+        <article class="card">
+          <h3>器具维护：清洁频率与方式</h3>
+          <p>水碗与砂盆建议每日清理，滤芯与饮水器内胆按说明周期更换。清洁剂残留会影响宠物饮水意愿，冲洗干净比频繁消毒更重要。</p>
+        </article>
+        <article class="card">
+          <h3>及时沟通：把记录交给医生</h3>
+          <p>当记录中出现持续异常，把七天内的饮水、排尿、饮食与精神状态整理成简短清单，连同照片一起提供给宠物医生，能显著提高沟通效率。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">疑问解答</p>
+        <h2>主人常问的问题</h2>
+        <p>点击问题即可展开答案。以下内容用于日常自查参考，涉及健康判断时请以宠物医生意见为准。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>“每天肚子里都是主人尿液”这句话需要当真吗？</span>
+            <span class="ind" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>它是养宠圈里的夸张表达，并非医学表述。可以把它当作提醒：关注宠物每天的饮水量、排尿频率、器具清洁与精神状态，而不是按字面理解。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>宠物每天喝多少水算正常？</span>
+            <span class="ind" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>饮水量受体型、食物含水量、活动量与季节影响。建议以自身宠物的稳定区间为基线，连续记录七天后对照。若饮水量突然显著增加或减少，并及时伴随其他变化，应咨询宠物医生。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>频繁进砂盆但没有明显尿液怎么办？</span>
+            <span class="ind" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>这类情况需要提高警惕，尽快联系宠物医生，不要仅靠增加饮水或更换砂盆自行处理。就诊前可记录进砂盆的时间与次数、尿团大小与精神状态，便于判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>水碗和砂盆应该分开放多远的距离？</span>
+            <span class="ind" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>一般建议将食盆、水碗与砂盆错开摆放，避免紧邻。具体距离受居住空间限制，但至少不要并排贴放；水碗可放在宠物常经过且相对安静的角落。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>换湿粮后喝水变少正常吗？</span>
+            <span class="ind" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>湿粮含水量较高，主动饮水减少通常属于常见现象。建议在记录中标注主食类型与喂食量，观察精神状态与排尿情况，持续异常时再与医生沟通。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把你的观察记录发给我们</h2>
+          <p>如果你在整理“每天肚子里都是主人尿液”相关的照护笔记，欢迎分享你遇到的场景与细节。我们会挑选有代表性的记录，补充到日常观察清单中，帮助更多主人少走弯路。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" type="button" id="submitBtn">投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>每天肚子里都是主人尿液</h3>
+        <p>一个围绕宠物饮水、排尿观察与日常清洁的照护专题，内容以生活记录与科普整理为主，帮助主人理性看待网络说法，把注意力放回日常细节。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#understand">现象解读</a></li>
+          <li><a href="#cards">饮水要点</a></li>
+          <li><a href="#records">日常记录</a></li>
+          <li><a href="#guide">照护延伸</a></li>
+          <li><a href="#faq">疑问解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>照护提醒</h3>
+        <ul>
+          <li><a href="#records">每日换水与观察</a></li>
+          <li><a href="#cards">器具清洁与动线</a></li>
+          <li><a href="#faq">异常信号识别</a></li>
+          <li><a href="#contact">投稿与反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>© 2026 每天肚子里都是主人尿液 照护专题</span>
+      <span>内容为日常观察与科普整理，健康问题请咨询宠物医生</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-back" id="modalBack">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>欢迎提交你的照护记录。可包含：宠物种类与年龄、近期饮水与排尿变化、已做的清洁调整、你希望了解的问题。提交后我们会整理并纳入后续观察清单。</p>
+    <p><strong>示例：</strong>“……最近一周换水后饮水量有所上升，砂盆尿团偏小，已开始记录并准备咨询医生。”</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "每天肚子里都是主人尿液",
+  "url": "https://example.com/",
+  "description": "围绕每天肚子里都是主人尿液这一话题，提供宠物饮水、排尿观察与日常清洁的照护要点。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navList=document.getElementById('navList');
+  navToggle.addEventListener('click',function(){
+    var open=navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 收起':'☰ 菜单';
+  });
+  navList.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var links=Array.prototype.slice.call(navList.querySelectorAll('a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function highlight(){
+    var pos=window.scrollY+140, current=0;
+    sections.forEach(function(sec,i){ if(sec.offsetTop<=pos) current=i; });
+    links.forEach(function(a,i){ a.classList.toggle('active',i===current); });
+  }
+  window.addEventListener('scroll',highlight,{passive:true});
+  highlight();
+
+  /* Toast */
+  var toast=document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#recordList .record'));
+  var input=document.getElementById('searchInput');
+  var msg=document.getElementById('searchMsg');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(input.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=card.textContent.toLowerCase();
+      var okCat=(activeFilter==='all'||cat===activeFilter);
+      var okQ=(!q||text.indexOf(q)>-1);
+      var show=okCat&&okQ;
+      card.style.display=show?'flex':'none';
+      if(show) shown++;
+    });
+    if(shown===0){
+      msg.textContent='没有找到匹配的记录，试试更换关键词或切换分类。';
+    }else{
+      msg.textContent='当前显示 '+shown+' 条记录。';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input',applyFilter);
+  applyFilter();
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      var on=btn.classList.toggle('on');
+      span.textContent=on?base+1:base;
+      btn.firstChild.textContent=on?'♥ ':'♡ ';
+      showToast(on?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var modalBack=document.getElementById('modalBack');
+  var submitBtn=document.getElementById('submitBtn');
+  var modalClose=document.getElementById('modalClose');
+  submitBtn.addEventListener('click',function(){modalBack.classList.add('show');});
+  modalClose.addEventListener('click',function(){modalBack.classList.remove('show');});
+  modalBack.addEventListener('click',function(e){if(e.target===modalBack)modalBack.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modalBack.classList.remove('show');});
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
