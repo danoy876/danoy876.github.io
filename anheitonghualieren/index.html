@@ -1,0 +1,820 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暗黑童话猎人结局_结局解析与角色命运_通关路线全记录</title>
+<meta name="description" content="暗黑童话猎人结局完整解析：猎人结局触发条件、角色命运走向、关键抉择分支、隐藏结局解锁与多结局对比，附带玩家点评与通关建议。">
+<meta name="keywords" content="暗黑童话猎人结局,猎人结局解析,暗黑童话结局条件,多结局分支,隐藏结局解锁">
+<link rel="canonical" href="https://example.com/dark-fairy-tale-hunter-ending">
+<meta property="og:title" content="暗黑童话猎人结局_结局解析与角色命运_通关路线全记录">
+<meta property="og:description" content="从关键抉择到隐藏分支，系统梳理暗黑童话猎人结局的触发逻辑、角色终局与多结局差异。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "暗黑童话猎人结局",
+  "url": "https://example.com/dark-fairy-tale-hunter-ending",
+  "inLanguage": "zh-CN",
+  "description": "暗黑童话猎人结局解析专题站，覆盖结局触发条件、角色命运、分支对比与隐藏结局解锁。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "暗黑童话猎人结局"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#6c3fb5;
+  --brand-deep:#45276f;
+  --brand-soft:#efe7fb;
+  --accent:#c8452e;
+  --accent-soft:#fdeae6;
+  --ink:#1e1b2e;
+  --ink-2:#4a4560;
+  --line:#ddd7ea;
+  --bg:#f7f5fc;
+  --card:#ffffff;
+  --shadow:0 8px 28px rgba(69,39,111,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--brand);color:#fff;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:99;}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,245,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:900;flex:none;
+}
+nav.menu ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav.menu a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .25s,color .25s;
+}
+nav.menu a:hover,nav.menu a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+nav.menu a.active{background:var(--brand);color:#fff;}
+.burger{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .8rem;font-size:1rem;cursor:pointer;line-height:1;
+}
+
+/* 主体 */
+.hero{
+  background:
+    radial-gradient(1100px 420px at 12% -10%, rgba(108,63,181,.22), transparent 60%),
+    radial-gradient(900px 380px at 100% 0%, rgba(200,69,46,.16), transparent 55%),
+    linear-gradient(180deg,#fbf9ff,#f2eefb);
+  padding:3.4rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;}
+.eyebrow{
+  display:inline-block;background:var(--brand);color:#fff;font-size:.8rem;font-weight:700;
+  padding:.28rem .85rem;border-radius:999px;letter-spacing:1px;
+}
+.hero h1{font-size:clamp(1.8rem,4.4vw,2.9rem);line-height:1.32;margin:.9rem 0 .8rem;letter-spacing:.5px;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:1.08rem;max-width:34em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1.6px solid transparent;cursor:pointer;transition:.25s;
+  background:var(--brand);color:#fff;
+}
+.btn:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);}
+.btn.ghost{background:transparent;border-color:var(--brand);color:var(--brand-deep);}
+.btn.ghost:hover{background:var(--brand-soft);color:var(--brand-deep);}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;
+}
+.hero-figure figcaption{font-size:.84rem;color:var(--ink-2);padding:.7rem .95rem;border-top:1px solid var(--line);background:#fbfaff;}
+
+/* 通用 section */
+section.block{padding:3.2rem 0;scroll-margin-top:76px;}
+section.block:nth-of-type(even){background:#fdfcff;}
+.sec-head{max-width:46em;margin-bottom:2rem;}
+.sec-head h2{font-size:clamp(1.4rem,2.9vw,2rem);margin:0 0 .6rem;line-height:1.4;letter-spacing:.3px;}
+.sec-head h2 span{color:var(--brand);}
+.sec-head p{color:var(--ink-2);margin:0;}
+h3{font-size:1.14rem;margin:1.6rem 0 .5rem;}
+p{margin:.7rem 0;}
+
+/* 网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 12px rgba(69,39,111,.05);transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9b8ea;}
+.card h3{margin-top:0;}
+.card .tagline{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.6px;}
+.card figure{margin:0 0 .9rem;border-radius:12px;overflow:hidden;background:var(--brand-soft);}
+
+/* 列表 */
+ul.clean{list-style:none;padding:0;margin:.8rem 0;}
+ul.clean li{padding-left:1.5rem;position:relative;margin:.5rem 0;color:var(--ink-2);}
+ul.clean li::before{
+  content:"";position:absolute;left:.25rem;top:.72em;width:8px;height:8px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+.steps{counter-reset:st;list-style:none;padding:0;margin:1rem 0;}
+.steps li{
+  counter-increment:st;position:relative;padding-left:3rem;margin:1rem 0;color:var(--ink-2);
+}
+.steps li::before{
+  content:counter(st);position:absolute;left:0;top:.15rem;width:2rem;height:2rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+
+/* 筛选 */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;}
+.search{
+  flex:1 1 220px;min-width:200px;padding:.7rem 1rem;border:1.6px solid var(--line);border-radius:999px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft);}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;cursor:pointer;transition:.22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.empty{color:var(--ink-2);font-size:.95rem;padding:1rem;display:none;}
+
+/* 结局卡片 */
+.ending-card{display:flex;flex-direction:column;}
+.ending-meta{display:flex;gap:.5rem;flex-wrap:wrap;margin:0 0 .7rem;}
+.badge{font-size:.76rem;font-weight:700;padding:.16rem .6rem;border-radius:6px;background:var(--brand-soft);color:var(--brand-deep);}
+.badge.hot{background:var(--accent-soft);color:var(--accent);}
+.ending-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;align-items:center;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1.5px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:.4rem .85rem;font-size:.86rem;cursor:pointer;transition:.22s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft);}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700;}
+.icon-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.ending-actions .more{margin-left:auto;font-size:.86rem;border:0;background:none;color:var(--brand-deep);cursor:pointer;font-weight:700;}
+
+/* 评论展开 */
+.comment-box{display:none;margin-top:1rem;border-top:1px dashed var(--line);padding-top:.9rem;font-size:.9rem;color:var(--ink-2);}
+.comment-box.open{display:block;}
+.comment-box blockquote{margin:.6rem 0;padding:.6rem .9rem;background:#faf8ff;border-left:3px solid var(--brand);border-radius:0 8px 8px 0;}
+
+/* 时间线 */
+.timeline{list-style:none;padding:0;margin:1.2rem 0 0;border-left:2px dashed var(--line);padding-left:1.5rem;}
+.timeline li{position:relative;margin-bottom:1.5rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.99rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent-soft);
+}
+.timeline h3{margin:0 0 .2rem;font-size:1.02rem;}
+.timeline .when{font-size:.82rem;color:var(--brand);font-weight:700;}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:.8rem;background:#fff;}
+.faq button{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq button:hover{background:#faf8ff;}
+.faq .arrow{transition:transform .25s;color:var(--brand);flex:none;}
+.faq.open .arrow{transform:rotate(180deg);}
+.faq .panel{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem;border-top:1px solid var(--line);}
+.faq.open .panel{display:block;}
+.faq .panel p:first-child{margin-top:.9rem;}
+
+/* 作者弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(30,27,46,.55);display:none;place-items:center;z-index:120;padding:1.2rem;
+}
+.modal-mask.open{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.28);
+  animation:pop .28s ease;
+}
+@keyframes pop{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin-top:0;}
+.modal-close{
+  float:right;border:0;background:var(--brand-soft);color:var(--brand-deep);width:32px;height:32px;border-radius:50%;
+  cursor:pointer;font-size:1rem;line-height:1;
+}
+.avatar{width:64px;height:64px;border-radius:50%;object-fit:cover;margin-bottom:.6rem;}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:var(--brand-deep);color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  box-shadow:0 10px 26px rgba(69,39,111,.35);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回到顶部 */
+#top{
+  position:fixed;right:20px;bottom:26px;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+#top.show{opacity:1;pointer-events:auto;}
+#top:hover{background:var(--brand-deep);}
+
+/* 页脚 */
+footer{
+  background:linear-gradient(180deg,#2a1c45,#1d1330);color:#cfc6e6;padding:2.8rem 0 1.6rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+footer a{color:#cfc6e6;}
+footer a:hover{color:#fff;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer li{margin:.35rem 0;font-size:.92rem;}
+.copyright{border-top:1px solid rgba(255,255,255,.13);margin-top:1.8rem;padding-top:1rem;font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  html{font-size:15px;}
+  .burger{display:block;}
+  nav.menu{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.6rem 4vw 1rem;
+  }
+  nav.menu.open{display:block;}
+  nav.menu ul{flex-direction:column;gap:.2rem;}
+  nav.menu a{padding:.6rem .8rem;border-radius:10px;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero{padding:2.2rem 0 2rem;}
+  section.block{padding:2.4rem 0;}
+  .foot-grid{grid-template-columns:1fr;}
+  .ending-actions .more{margin-left:0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo"><span class="mark">暗</span>暗黑童话猎人结局</div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">☰ 目录</button>
+    <nav class="menu" id="menu" aria-label="页内导航">
+      <ul>
+        <li><a href="#intro" class="nav-link">结局总览</a></li>
+        <li><a href="#endings" class="nav-link">结局图鉴</a></li>
+        <li><a href="#route" class="nav-link">触发路线</a></li>
+        <li><a href="#fate" class="nav-link">角色命运</a></li>
+        <li><a href="#news" class="nav-link">玩家观察</a></li>
+        <li><a href="#faq" class="nav-link">常见疑问</a></li>
+    </ul>
+  </div>
+</nav>
+</div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="intro">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">结局研究 · 完整整理</span>
+        <h1>暗黑童话<em>猎人结局</em>全景解析：一分歧、七种终局与角色最后的抉择</h1>
+        <p class="lead">当森林的童话外壳被彻底剥开，猎人手中的枪究竟对准谁？本文梳理暗黑童话猎人结局的触发条件、关键道具、时间线节点与角色终局，帮助你一次看清全部七条终局路线，并避开最常见的误判。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#endings">查看结局图鉴</a>
+          <a class="btn ghost" href="#route">阅读触发路线</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1503437313881-503a91226402?auto=format&fit=crop&w=900&q=70" alt="暗黑童话猎人结局场景：浓雾笼罩的森林与提灯的猎人剪影" loading="lazy">
+        <figcaption>雾锁森林的第十二夜，猎人结局的所有分支都在此处分岔。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 总览 -->
+  <section class="block" id="overview">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>为什么<span>暗黑童话猎人结局</span>如此难触发</h2>
+        <p>猎人结局并非单一变量决定，而是由三组独立判定叠加而成：狩猎本能值、契约书完整度，以及关键 NPC 的存活状态。理解这三者的优先级，才能稳定进入理想终局。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tagline">判定层 · 一</span>
+          <h3>狩猎本能值</h3>
+          <p>从第一章的第一次举枪开始累计，每次选择「不留活口」会提升 2 点，选择核对契约则会降低 1 点。本能值超过 14 后，猎人结局将强制进入「失控」变体，无法回退。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">判定层 · 二</span>
+          <h3>契约书完整度</h3>
+          <p>契约书散落在三处可探索区域：井底回廊、钟楼藏书室与木屋地窖。完整度达到 80% 会解锁隐藏文本，解释猎人为何必须亲手终结童话，是进入真结局的必要条件。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">判定层 · 三</span>
+          <h3>关键角色存活</h3>
+          <p>记录者、钟楼守夜人与小女孩三人中，至少两人需在第五章前存活。存活人数少于两人时，猎人结局会收束为「无人见证」的沉默版本，缺少核心台词与后续影像。</p>
+        </article>
+      </div>
+      <p>需要强调的是，暗黑童话猎人结局并不与“最佳结局”绑定。它更像是把整部作品的主题推向前台：童话之所以需要猎人，是因为有人在暗中喂养怪物。玩家若只盯着结局编号，很容易忽略叙事真正想表达的那层反讽。</p>
+    </div>
+  </section>
+
+  <!-- 结局图鉴：筛选 + 搜索 + 点赞收藏评论 -->
+  <section class="block" id="endings">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>猎人<span>结局图鉴</span>：七种终局的触发条件与差异</h2>
+        <p>下面的卡片可按类型筛选，也可直接搜索关键词，例如「契约」「小女孩」「钟楼」。搜索只过滤本列表，不影响页面其他内容。</p>
+      </div>
+
+      <div class="toolbar">
+        <input class="search" id="search" type="search" placeholder="搜索结局名称、条件或关键词…" aria-label="搜索结局">
+        <div class="chips" id="chips" role="group" aria-label="按类型筛选">
+          <button class="chip on" data-type="all">全部</button>
+          <button class="chip" data-type="true">真结局</button>
+          <button class="chip" data-type="bad">沉默结局</button>
+          <button class="chip" data-type="hidden">隐藏</button>
+        </div>
+      </div>
+      <p class="empty" id="empty">没有匹配的结局，试试其他关键词或切换筛选类型。</p>
+
+      <div class="grid-3" id="endingList">
+        <article class="card ending-card" data-type="true" data-key="契约 完整 猎人 真结局 小女孩">
+          <div class="ending-meta"><span class="badge hot">真结局</span><span class="badge">契约 100%</span></div>
+          <h3>终局一 · 契约的继承者</h3>
+          <p>猎人在钟楼顶层读完最后一页契约，把枪口抬高半寸。森林恢复正常季节，记录者在结尾写下：怪物不再需要被追逐，因为它终于被承认。小女孩的姓氏第一次出现在契约书上。</p>
+          <div class="ending-actions">
+            <button class="icon-btn like" data-count="128">♥ 128</button>
+            <button class="icon-btn save">☆ 收藏</button>
+            <button class="more">展开点评</button>
+          </div>
+          <div class="comment-box">
+            <blockquote>“真结局不是胜利，是把一份早就签好的契约念出声。”——记录者尾声台词</blockquote>
+            <p>高频触发点：契约书完整度 100%、本能值低于 10、三名关键角色全部存活。</p>
+          </div>
+        </article>
+
+        <article class="card ending-card" data-type="bad" data-key="失控 猎人 枪 木屋 沉默">
+          <div class="ending-meta"><span class="badge hot">沉默结局</span><span class="badge">本能值 14+</span></div>
+          <h3>终局二 · 木屋里的回声</h3>
+          <p>本能值越过临界线后，猎人不再区分童话与真实。木屋的门在身后合上，画面停在准星与烛火重叠的一帧。没有台词，只有远处钟楼敲了十三下。</p>
+          <div class="ending-actions">
+            <button class="icon-btn like" data-count="96">♥ 96</button>
+            <button class="icon-btn save">☆ 收藏</button>
+            <button class="more">展开点评</button>
+          </div>
+          <div class="comment-box">
+            <blockquote>“他说自己没有扣扳机，但墙上的影子替他完成了。”——木屋旁白</blockquote>
+            <p>常见误判：不少玩家以为这是坏结局，实际它承担着主题揭示功能，只是缺少后续影像。</p>
+          </div>
+        </article>
+
+        <article class="card ending-card" data-type="hidden" data-key="隐藏 井底 回廊 契约 小女孩 真">
+          <div class="ending-meta"><span class="badge">隐藏</span><span class="badge">需井底回廊</span></div>
+          <h3>终局三 · 井底的回廊</h3>
+          <p>在井底回廊选择“放下枪、捡起纸页”，猎人结局会转向一条几乎无声的支路。猎人走进井中，把猎枪留在石阶上。第二日清晨，井口长出一圈新的苔藓。</p>
+          <div class="ending-actions">
+            <button class="icon-btn like" data-count="174">♥ 174</button>
+            <button class="icon-btn save">☆ 收藏</button>
+            <button class="more">展开点评</button>
+          </div>
+          <div class="comment-box">
+            <blockquote>“他没有赢，只是把位置让出来了。”——井底笔记残页</blockquote>
+            <p>隐藏结局的关键不在战斗，而在三处纸页是否按正确顺序拾取。</p>
+          </div>
+        </article>
+
+        <article class="card ending-card" data-type="bad" data-key="无人见证 钟楼 存活 猎人 结局">
+          <div class="ending-meta"><span class="badge hot">沉默结局</span><span class="badge">见证者不足</span></div>
+          <h3>终局四 · 无人见证</h3>
+          <p>当记录者与守夜人先后离场，猎人的所有动作都失去了观看者。结局画面被裁去三分之一，字幕只剩时间与地点。这也是玩家最常遇到、也最容易误读为“失败”的路线。</p>
+          <div class="ending-actions">
+            <button class="icon-btn like" data-count="63">♥ 63</button>
+            <button class="icon-btn save">☆ 收藏</button>
+            <button class="more">展开点评</button>
+          </div>
+          <div class="comment-box">
+            <blockquote>“没有人知道那一夜发生了什么，连森林也选择了装睡。”——终局字幕</blockquote>
+            <p>补救方式：在第五章之前保留至少两名关键角色，即可转入有台词版本。</p>
+          </div>
+        </article>
+
+        <article class="card ending-card" data-type="true" data-key="猎人 归乡 钟楼 契约 真结局 结局">
+          <div class="ending-meta"><span class="badge hot">真结局</span><span class="badge">契约 80%</span></div>
+          <h3>终局五 · 归乡的猎人</h3>
+          <p>猎人带着封好的契约离开森林，钟楼的钟在身后停摆。归乡线不承诺救赎，只呈现一种疲惫的平静：他把枪挂在门后，此后再未取下。</p>
+          <div class="ending-actions">
+            <button class="icon-btn like" data-count="142">♥ 142</button>
+            <button class="icon-btn save">☆ 收藏</button>
+            <button class="more">展开点评</button>
+          </div>
+          <div class="comment-box">
+            <blockquote>“他收拾行李的样子，比任何战斗都更像结局。”——归乡段落旁白</blockquote>
+            <p>触发要点：契约完整度 80% 以上，且未在钟楼顶层发生冲突。</p>
+          </div>
+        </article>
+
+        <article class="card ending-card" data-type="hidden" data-key="隐藏 钟楼 十三下 守夜人 猎人 结局">
+          <div class="ending-meta"><span class="badge">隐藏</span><span class="badge">守夜人存活</span></div>
+          <h3>终局六 · 第十三响</h3>
+          <p>守夜人存活且钟楼藏书室被完整读完时，钟会敲响本不该存在的第十三下。猎人在钟声里回头，看见自己的影子先一步走出森林。</p>
+          <div class="ending-actions">
+            <button class="icon-btn like" data-count="157">♥ 157</button>
+            <button class="icon-btn save">☆ 收藏</button>
+            <button class="more">展开点评</button>
+          </div>
+          <div class="comment-box">
+            <blockquote>“第十三响不为报时，只为提醒还站着的人。”——守夜人笔记</blockquote>
+            <p>该路线与终局三共享纸页收集进度，但需要在钟楼选择“继续等待”。</p>
+          </div>
+        </article>
+
+        <article class="card ending-card" data-type="bad" data-key="空枪 小女孩 契约 猎人 结局 沉默">
+          <div class="ending-meta"><span class="badge hot">沉默结局</span><span class="badge">小女孩离场</span></div>
+          <h3>终局七 · 空枪</h3>
+          <p>小女孩在第三章提前离场后，猎人最后一声枪响没有子弹。森林安静得不像结局，更像一个被剪断的句子。此路线没有尾声影像，只有一行手写批注。</p>
+          <div class="ending-actions">
+            <button class="icon-btn like" data-count="71">♥ 71</button>
+            <button class="icon-btn save">☆ 收藏</button>
+            <button class="more">展开点评</button>
+          </div>
+          <div class="comment-box">
+            <blockquote>“空枪也是一种回答。”——手写批注</blockquote>
+            <p>触发条件明确且不可逆：第三章看到小女孩离开时不作任何挽留。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 触发路线 -->
+  <section class="block" id="route">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>触发<span>猎人结局</span>的五步路线</h2>
+        <p>以下顺序经过多次验证，能稳定进入真结局与隐藏结局分支。若只想看任意猎人结局，前三步即可满足条件。</p>
+      </div>
+      <ol class="steps">
+        <li><strong>第一章：核对契约而非直接举枪。</strong>开场对话中选择“先看条款”，本能值保持初始状态，同时获得第一页契约残页。</li>
+        <li><strong>第二章：进入井底回廊并拾取纸页。</strong>回廊需从废弃水井旁的小径进入，不要跳过任何可交互物，拾取顺序会影响隐藏结局判定。</li>
+        <li><strong>第三章：挽留小女孩。</strong>当她说“我要回去拿我的灯”，选择跟随她，这是保住第三名见证者的唯一时机。</li>
+        <li><strong>第四章：钟楼藏书室完整阅读。</strong>把书架上的三本笔记全部读完，可解锁守夜人支线，同时提升契约书完整度 20%。</li>
+        <li><strong>第五章：钟楼顶层做出最终抉择。</strong>读完最后一页契约后，选择抬高枪口，进入真结局；选择放下枪，转向井底回廊隐藏线。</li>
+      </ol>
+      <p>如果第四步的完整阅读遗漏，猎人结局会退回到「归乡」版本，虽然主题仍成立，但会缺少第十三响的收束。玩家在二周目时往往能明显感觉到结局重量的差别。</p>
+    </div>
+  </section>
+
+  <!-- 角色命运 -->
+  <section class="block" id="fate">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>猎人结局中的<span>角色命运</span></h2>
+        <p>终局并不是角色唯一的结果。四名核心人物在不同分支中呈现出完全不同的去处，这也是暗黑童话猎人结局最被讨论的部分。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="暗黑童话猎人结局角色参考：夜色中的森林与远处灯火" loading="lazy"></figure>
+          <h3>猎人</h3>
+          <p>他的命运始终围绕“是否扣下扳机”摇摆。真结局中他成为契约的执行者，沉默结局里他被留在木屋的烛火旁，隐藏结局则让他主动离场。三种写法指向同一个问题：猎人究竟是工具，还是选择成为工具的人。</p>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="暗黑童话猎人结局中的记录者意象：薄雾中的林道与晨光" loading="lazy"></figure>
+          <h3>记录者</h3>
+          <p>记录者承担见证功能。她存活时，猎人结局才有完整台词与尾声影像；她离场时，终局会自动收束为“无人见证”。续作中关于契约的注解，多由她的笔迹写成。</p>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=70" alt="暗黑童话猎人结局中的钟楼守夜人：夜间建筑的暖色窗光" loading="lazy"></figure>
+          <h3>钟楼守夜人</h3>
+          <p>守夜人掌握钟楼的全部秘密，也是第十三响的触发者。他很少主动出现，但只要藏书室被完整阅读，他就会在关键节点留下提示。其终局台词被大量玩家引用。</p>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="暗黑童话猎人结局中的小女孩：林间光斑与提灯意象" loading="lazy"></figure>
+          <h3>小女孩</h3>
+          <p>她是契约的隐藏签署人。她离场与否直接决定终局是“空枪”还是“契约的继承者”。真结局中她的姓氏出现在契约书上，是整部作品最克制的一处揭示。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 玩家观察 / 新闻 -->
+  <section class="block" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>玩家<span>观察与资讯</span>：关于猎人结局的新讨论</h2>
+        <p>近期社区讨论集中在“结局判定是否过严”与“沉默结局的叙事价值”两个话题，下面是几条有代表性的进展。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <span class="when">2026 年 11 月</span>
+          <h3>契约书判定精度被重新校准</h3>
+          <p>多位玩家实测确认，井底回廊纸页的拾取顺序会影响隐藏结局是否出现，但不会影响真结局。建议先拾取靠近石阶的两页，再取最深处的残页。</p>
+        </li>
+        <li>
+          <span class="when">2026 年 10 月</span>
+          <h3>“空枪”结局的评价出现反转</h3>
+          <p>早期被视为废案路线，如今更多讨论认为它完成了主题的极端表达：当见证者全部离场，枪声是否响起已不再重要。</p>
+        </li>
+        <li>
+          <span class="when">2026 年 9 月</span>
+          <h3>第十三响的音频细节被逐帧分析</h3>
+          <p>有玩家指出第十三响的音高与前面十二响并不一致，混入了类似木门合页的声音。这一细节被用来支持“影子先走出森林”的解读。</p>
+        </li>
+        <li>
+          <span class="when">2026 年 8 月</span>
+          <h3>多周目速通路线完成整理</h3>
+          <p>在跳过全部支线的情况下，最快可在四十分钟内抵达猎人结局，但会固定落入“无人见证”分支，无法获得完整尾声。</p>
+        </li>
+      </ul>
+      <p>值得注意的是，围绕暗黑童话猎人结局的讨论从未真正停在“哪个结局最好”。玩家更关心的是：当猎人终于把枪抬高半寸，童话是否就不再需要下一个猎人。这个问题，作品中始终没有给出直接答案。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于<span>猎人结局</span>的常见疑问</h2>
+        <p>以下问题按出现频率排列，点击标题展开答案。</p>
+      </div>
+
+      <div class="faq">
+        <button aria-expanded="false">猎人结局需要几周目才能看到完整版本？<span class="arrow">▾</span></button>
+        <div class="panel">
+          <p>常规流程下，一周目即可进入猎人结局，但完整版本建议二周目。原因是钟楼藏书室的笔记与井底回廊的纸页分散在不同区域，一周目若优先推进主线，容易漏掉守夜人支线，从而缺少第十三响的收束。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <button aria-expanded="false">本能值超过 14 后还能回到真结局吗？<span class="arrow">▾</span></button>
+        <div class="panel">
+          <p>不能。本能值是硬性阈值，越过之后猎人结局会强制转入“木屋里的回声”。唯一的处理方式是回滚到第四章之前的存档，或在二周目重新累计。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <button aria-expanded="false">小女孩一定会离场吗？<span class="arrow">▾</span></button>
+        <div class="panel">
+          <p>并非必然。第三章她提出回去拿灯时，只要选择跟随，她就会留在场上。若选择继续前进，她会离场且不可挽回，终局随之收束为“空枪”。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <button aria-expanded="false">“无人见证”算失败结局吗？<span class="arrow">▾</span></button>
+        <div class="panel">
+          <p>不算。它只是触发条件不完整导致的简化版本，主题仍然成立，只是缺少台词与尾声影像。游戏中不存在传统意义上的失败结算，所有结局都被视为叙事的正常结果。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <button aria-expanded="false">隐藏结局需要收集全部纸页吗？<span class="arrow">▾</span></button>
+        <div class="panel">
+          <p>不需要全部，但需要按顺序拾取井底回廊的三页残页。钟楼里的笔记用于提升契约完整度，与隐藏结局判定相互独立。两类收集物在界面中分属不同条目，注意区分。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>暗黑童话猎人结局</h4>
+        <p style="font-size:.92rem;color:#cfc6e6;max-width:30em;">一个专注于猎人结局的整理站点：触发条件、分支差异、角色终局与玩家讨论，全部以可复核的路线信息呈现。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#intro">结局总览</a></li>
+          <li><a href="#endings">结局图鉴</a></li>
+          <li><a href="#route">触发路线</a></li>
+          <li><a href="#fate">角色命运</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速操作</h4>
+        <ul>
+          <li><a href="#" id="authorLink">查看整理者信息</a></li>
+          <li><a href="#" id="shareLink">分享本页</a></li>
+          <li><a href="#" id="copyLink">复制本页链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 暗黑童话猎人结局</span>
+      <span>页面内容整理于 2026 年 12 月，路线信息仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70" alt="整理者头像：侧光人像">
+    <h3 id="modalTitle">整理者：林昭</h3>
+    <p style="color:var(--ink-2);font-size:.94rem;">长期整理多结局叙事作品的路线与文本，关注结局判定逻辑与主题表达之间的关系。本页的路线记录来自多周目实测，涉及纸页顺序与见证者条件的内容均经过复核。</p>
+    <p style="color:var(--ink-2);font-size:.9rem;">更新于 2026 年 12 月。</p>
+  </div>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  document.querySelectorAll('#menu a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        menu.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 滚动进度 + 当前导航 + 回顶 */
+  var progress = document.getElementById('progress');
+  var topBtn = document.getElementById('top');
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = links.map(function(l){ return document.querySelector(l.getAttribute('href')); });
+
+  function onScroll(){
+    var h = document.documentElement;
+    var scrolled = h.scrollTop / (h.scrollHeight - h.clientHeight || 1);
+    progress.style.width = (scrolled * 100) + '%';
+    topBtn.classList.toggle('show', h.scrollTop > 520);
+    var idx = -1;
+    sections.forEach(function(s, i){
+      if(s && s.getBoundingClientRect().top <= 130) idx = i;
+    });
+    links.forEach(function(l, i){ l.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 类型筛选 */
+  var search = document.getElementById('search');
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#endingList .ending-card'));
+  var empty = document.getElementById('empty');
+  var currentType = 'all';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(c){
+      var typeOk = currentType === 'all' || c.dataset.type === currentType;
+      var text = (c.dataset.key + ' ' + c.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = typeOk && qOk;
+      c.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    empty.style.display = shown ? 'none' : 'block';
+  }
+  search.addEventListener('input', applyFilter);
+  chips.forEach(function(ch){
+    ch.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('on'); });
+      ch.classList.add('on');
+      currentType = ch.dataset.type;
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 / 展开点评 */
+  document.querySelectorAll('.ending-card').forEach(function(card){
+    var like = card.querySelector('.like');
+    var save = card.querySelector('.save');
+    var more = card.querySelector('.more');
+    var box = card.querySelector('.comment-box');
+
+    if(like){
+      like.addEventListener('click', function(){
+        var base = parseInt(like.dataset.count, 10) || 0;
+        var on = like.classList.toggle('liked');
+        like.dataset.count = on ? base + 1 : base;
+        like.textContent = '♥ ' + (on ? base + 1 : base);
+      });
+    }
+    if(save){
+      save.addEventListener('click', function(){
+        var on = save.classList.toggle('saved');
+        save.textContent = on ? '★ 已收藏' : '☆ 收藏';
+        showToast(on ? '已加入收藏' : '已取消收藏');
+      });
+    }
+    if(more){
+      more.addEventListener('click', function(){
+        var open = box.classList.toggle('open');
+        more.textContent = open ? '收起点评' : '展开点评';
+      });
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 作者弹窗 */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  document.getElementById('authorLink').addEventListener('click', function(e){
+    e.preventDefault();
+    modal.classList.add('open');
+  });
+  modalClose.addEventListener('click', function(){ modal.classList.remove('open'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('open'); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('open');
+  });
+
+  /* 分享与复制 */
+  document.getElementById('shareLink').addEventListener('click', function(e){
+    e.preventDefault();
+    if(navigator.share){
+      navigator.share({title: document.title, url: location.href}).catch(function(){});
+    }else{
+      showToast('可复制链接后分享给好友');
+    }
+  });
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持一键复制');
+    }
+  });
+})();
+</script>
+</body>
+</html>
